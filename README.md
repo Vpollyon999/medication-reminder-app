@@ -3,7 +3,7 @@
 A medication reminder app that reminds the patient to take a dose, alerts a caregiver after missed reminders, and uses an AI model to read the patient's replies. An orchestrator in our own code decides the next step, enforces limits (max 3 reminders), and requires the caregiver's approval for anything that can't be undone, like ordering a refill.
 
 ## Live app
-(link goes here after deployment)
+[(link goes here after deployment)](https://medication-reminder.streamlit.app/)
 
 ## Project structure
 - frontend/ : screens and user flows
