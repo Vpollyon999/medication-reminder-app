@@ -6,7 +6,7 @@ A medication reminder app that reminds the patient to take a dose, alerts a care
 https://medication-reminder.streamlit.app/
 
 ## Figma prototype
-PASTE-DOAE'S-FIGMA-LINK-HERE
+https://www.figma.com/proto/05dH5gxKWxTwRf1a7oDtEb/FEKERNI?page-id=52%3A2&node-id=98-181&starting-point-node-id=98%3A181&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1
 
 ## Project structure
 - app.py : the Streamlit app (entry point)
