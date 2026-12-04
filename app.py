@@ -1,4 +1,8 @@
-import streamlit as st
+"""FEKERNI - entry point of the app.
 
-st.title("Medication Reminder App")
-st.write("Hosting works. The real app is coming soon.")
+Run locally:  streamlit run app.py
+The screens live in frontend/, the reminder engine and alerts in backend/.
+"""
+from frontend.main import run
+
+run()
