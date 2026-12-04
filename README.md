@@ -7,7 +7,7 @@ A medication reminder app that reminds the patient to take a dose, alerts a care
 - Backend API (Netlify): https://medication-reminder-app-l4f1.netlify.app
 
 ## Figma prototype
-https://www.figma.com/proto/05dH5gxKWxTwRf1a7oDtEb/FEKERNI-lowfi-prototype?page-id=42%3A2&node-id=44-892&starting-point-node-id=44%3A892&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1 
+https://www.figma.com/proto/05dH5gxKWxTwRf1a7oDtEb/FEKERNI-lowfi-prototype?page-id=42%3A2&node-id=44-892&starting-point-node-id=44%3A892&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1 ](https://www.figma.com/proto/05dH5gxKWxTwRf1a7oDtEb/FEKERNI-lowfi-prototype?page-id=52%3A2&node-id=54-381&starting-point-node-id=54%3A381&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1
 
 ## Project structure
 - app.py : the Streamlit app (entry point)
